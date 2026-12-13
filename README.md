@@ -43,7 +43,8 @@ The range is set at the top of the sketch (the example below is 1 Hz to
 ```
 
 ## Screenshots
-![Proteus simulation](images/simulation.png)
+<img width="980" height="610" alt="image" src="https://github.com/user-attachments/assets/b5dd1f6a-8f2b-4f12-ae37-580daf15bd77" />
+
 
 ## Repository Contents
 - `Frequency_Generator.ino` - Arduino sketch
